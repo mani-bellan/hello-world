@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 492 300" width="984" height="600">
+  <style>svg>g{display:none}svg>g:target{display:inline}</style>
+  <rect width="492" height="300" fill="#fcf8e9"/>
+  <defs>
+    <path id="blade" d="M0 0 Q-95-97 0-236 Q95-97 0 0Z"/>
+    <path id="ribs" fill="none" stroke-linecap="round" d="M0 19V-222 M0-27Q27-42 34-71 M0-66Q33-84 40-113 M0-105Q29-124 34-153 M0-146Q18-160 21-187"/>
+    <g id="leaf"><use href="#blade"/><use href="#ribs"/><use href="#ribs" transform="scale(-1 1)"/></g>
+    <g id="sprout" stroke="#53672f" stroke-width="4">
+      <path d="M0 8Q5-80 23-170" fill="none"/>
+      <use href="#leaf" transform="translate(4 -30) rotate(-55) scale(.55)"/>
+      <use href="#leaf" transform="translate(15 -80) rotate(53) scale(.54)"/>
+      <use href="#leaf" transform="translate(19 -125) rotate(12) scale(.17 .34)"/>
+    </g>
+    <g id="frame" fill="none" stroke-linecap="round">
+      <path stroke="#805032" stroke-width="22" d="M243 221L248 147L224 87L226 37M248 149L320 93L330 38M234 116L155 81L145 39"/>
+      <path stroke="#b77b4c" stroke-width="5" d="M238 212L242 148L218 88L220 42M253 139L315 90L325 40M217 103L161 78L151 43"/>
+      <path stroke="#997349" stroke-width="3" d="M0 215H492"/>
+      <path stroke="#895b3d" stroke-width="8" d="M245 212L197 248L152 265M211 237L208 285M245 212L284 250L355 271M274 242L262 282"/>
+    </g>
+    <g id="bush"><path stroke="#7d5032" stroke-width="9" fill="none" d="M0 40V-10M0 23L-26-4M0 28L30-5"/><path fill="currentColor" d="M-40 0Q-49-35-20-30Q3-48 16-31Q55-35 41 4Q22 20 0 9Q-30 22-40 0"/></g>
+    <g id="row"><use href="#bush" x="54"/><use href="#bush" x="150"/><use href="#bush" x="246"/><use href="#bush" x="342"/><use href="#bush" x="438"/></g>
+    <g id="garden" color="#648943"><use href="#row" y="70"/><use href="#row" y="155"/><use href="#row" y="240"/></g>
+  </defs>
+  <g id="magnesium"><use href="#leaf" transform="translate(175 241) rotate(40) scale(1.5 1)" fill="#e8cf4b" stroke="#56853d" stroke-width="5"/></g>
+  <g id="nitrogen"><use href="#sprout" transform="translate(226 268) scale(1.18)" fill="#d6df8c"/></g>
+  <g id="potassium" transform="translate(175 241) rotate(40) scale(1.5 1)"><use href="#blade" fill="#925031"/><use href="#blade" fill="#e3b633" transform="scale(.91 .84)"/><use href="#leaf" fill="#7e9b43" stroke="#465c31" stroke-width="2" transform="scale(.81 .76)"/></g>
+  <g id="sulphur"><use href="#sprout" transform="translate(226 268) scale(1.18)" fill="#f7d945"/></g>
+  <g id="zinc" transform="translate(235 262)" stroke="#53713c" stroke-width="4" fill="#c2cd66">
+    <path d="M0 0L14-180M6-110Q-83-97-85-175Q-52-126 6-110M9-139Q97-215 108-145Q84-170 9-139M12-164Q-43-155-51-219Q-29-180 12-164"/>
+    <use href="#leaf" transform="translate(4 -44) rotate(65) scale(.55)" fill="#779d44"/>
+  </g>
+  <g id="borer"><use href="#frame"/><g fill="#2e2119" stroke="#dfb37b" stroke-width="2"><circle cx="277" cy="126" r="5"/><circle cx="293" cy="112" r="5"/><circle cx="312" cy="96" r="5"/></g><circle cx="295" cy="112" r="44" fill="none" stroke="#bb4d21" stroke-width="3"/></g>
+  <g id="roots"><use href="#frame"/><path fill="#bb4d21" opacity=".2" d="M0 216H492V300H0Z"/><ellipse cx="247" cy="251" rx="138" ry="43" stroke="#bb4d21" stroke-width="3" stroke-dasharray="8 4" fill="none"/></g>
+  <g id="collar"><use href="#frame"/><path d="M236 172q20 4 11 40q-19-14-11-40" fill="#381c10"/><circle cx="242" cy="198" r="38" fill="none" stroke="#bb4d21" stroke-width="3"/></g>
+  <g id="dieback"><use href="#frame"/><path d="M321 91l9-53" stroke="#3e281d" stroke-width="22"/><ellipse cx="330" cy="37" rx="12" ry="5" fill="#e4bf7a"/><ellipse cx="325" cy="69" rx="42" ry="59" fill="none" stroke="#bb4d21" stroke-width="3"/></g>
+  <g id="cold"><use href="#garden"/><use href="#row" y="240" color="#935738"/></g>
+  <g id="dry"><use href="#garden"/><use href="#bush" x="54" y="70" color="#bd903b"/><use href="#bush" x="150" y="70" color="#bd903b"/><use href="#bush" x="54" y="155" color="#bd903b"/></g>
+  <g id="decline"><use href="#garden"/><use href="#bush" x="246" y="155" color="#9d5840"/><use href="#bush" x="342" y="155" color="#c2953c"/><use href="#bush" x="246" y="240" color="#c2953c"/></g>
+</svg>

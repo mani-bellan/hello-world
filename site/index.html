@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hatti Tea · A Nilgiris grower’s field guide</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="guide.js"></script>
+<header id="home">
+  <img id="landscape" src="media/kattery.webp" alt="Tea fields climbing the valley at Kattery">
+  <nav>
+    <a class="brand" href="#home">
+      <svg width="43" height="44" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true">
+        <path d="M24 44Q21 25 30 10Q25 25 26 44M22 36Q6 36 2 18Q18 17 22 33L8 23ZM25 31Q28 14 46 13Q43 30 27 32L40 18ZM23 22Q12 14 19 2Q28 9 23 22"/>
+      </svg>Hatti Tea
+    </a>
+    <a href="#guide">Field guide</a><a href="#hospital">Tea hospital</a><a href="#calendar">Calendar</a><a href="#villages">Our hatties</a>
+    <button class="book" data-open="notes"><svg width="19" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><rect x="3" y="2" width="14" height="16" rx="2"/><path d="M7 2v16M1 6h4m-4 4h4m-4 4h4"/></svg>My notebook</button>
+  </nav>
+  <div class="cover">
+    <small>The Nilgiris &nbsp; / &nbsp; Tamil Nadu</small>
+    <h1>Growing tea<br><i>back home.</i></h1>
+    <p>A field guide for the next generation of tea growers in Thummanahatty, Morikal and Baralatty.</p>
+    <a class="action" href="#guide">Explore the guide <span>↓</span></a>
+  </div>
+  <div class="gallery">
+    <svg width="16" height="20" viewBox="0 0 16 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 19S1 12 1 8a7 7 0 1 1 14 0q0 4-7 11Z"/><circle cx="8" cy="8" r="2.4"/></svg>
+    <span id="caption" aria-live="polite">Glendale tea fields, Kattery</span>
+    <button aria-label="Previous photograph" id="prev">←</button><button aria-label="Next photograph" id="next">→</button>
+  </div>
+</header>
+<main>
+  <section id="guide">
+    <small>Field guide &nbsp; / &nbsp; 12 chapters</small>
+    <h2>From bush to factory</h2>
+    <div class="chapters">
+      <button data-open="care"><img src="media/ooty.webp" alt="Photograph · Rows of tea below trees at Monarch, Ooty"><small>01 / Estate care</small><strong>Walking your fields</strong> <span>↗</span></button>
+      <button data-open="shoot"><img src="media/shoot.webp" alt="Illustration · The folded bud stands between two open leaves"><small>02 / The tea bush</small><strong>Two leaves and a bud</strong> <span>↗</span></button>
+      <button data-open="rainfall"><img src="media/kattery.webp" alt="Photograph · Glendale, Kattery, a different valley in the Nilgiris"><small>03 / Local climate</small><strong>In the rain shadow</strong> <span>↗</span></button>
+      <button data-open="pluck"><img loading="lazy" src="media/pluck.webp" alt="Illustration · A hand-picked shoot above a collection basket"><small>04 / Hand plucking</small><strong>Choosing the next round</strong> <span>↗</span></button>
+      <button data-open="prune"><img loading="lazy" src="media/prune.webp" alt="Illustration · Woody branches below the plucking surface, not a cutting guide"><small>05 / Pruning</small><strong>Renewing the bush</strong> <span>↗</span></button>
+      <button data-open="soil"><img loading="lazy" src="media/soil.webp" alt="Illustration · A soil sample ready for labelling"><small>06 / Nutrition</small><strong>Reading a soil report</strong> <span>↗</span></button>
+      <button data-open="shade"><img loading="lazy" src="media/shade.webp" alt="Illustration · Shade trees above tea rows on a hillside"><small>07 / Shade & drainage</small><strong>Under the silver oaks</strong> <span>↗</span></button>
+      <button data-open="frost"><img loading="lazy" src="media/frost.webp" alt="Illustration · A frosty morning in a low-lying field"><small>08 / Weather stress</small><strong>After a cold night</strong> <span>↗</span></button>
+      <button data-open="health"><img loading="lazy" src="media/health.webp" alt="Illustration · Inspecting the underside of a leaf, not a diagnostic photograph"><small>09 / Pests & disease</small><strong>Turn the leaf over</strong> <span>↗</span></button>
+      <button data-open="weigh"><img loading="lazy" src="media/factory.webp" alt="Photograph · Highfield Tea Factory, Coonoor. An example of a factory, not our identified buyer"><small>10 / Cooperatives</small><strong>Reading a leaf slip</strong> <span>↗</span></button>
+      <button data-open="costs"><img loading="lazy" src="media/costs.webp" alt="Illustration · A grower’s ledger for receipts and expenses"><small>11 / Farm accounts</small><strong>What a kilo costs</strong> <span>↗</span></button>
+      <button data-open="year"><img loading="lazy" src="media/year.webp" alt="Illustration · A field calendar beside the tea garden"><small>12 / Seasonal planning</small><strong>Your year in tea</strong> <span>↗</span></button>
+    </div>
+  </section>
+  <section id="calendar">
+    <small>Seasonal calendar &nbsp; / &nbsp; Nilgiris</small>
+    <h2>A year in the fields</h2>
+    <div id="months" aria-label="Choose a month"></div>
+    <article aria-live="polite">
+      <div><h3 id="topic"></h3><p id="question"></p></div>
+      <div><ul id="walk"></ul><a id="source"></a></div>
+    </article>
+    <p class="fine">Suggested field walks based on Nilgiris district sources, not a live forecast. Follow conditions in your field. Confirm pruning dates and treatments with a local adviser.</p>
+  </section>
+  <section id="hospital">
+    <small>Field clinic &nbsp; / &nbsp; Nilgiris</small>
+    <h2>Visual tea hospital</h2>
+    <p>Choose the closest sign. Compare it with the published description, then confirm the cause with an adviser before treating the bush.</p>
+    <div class="symptoms" role="group" aria-label="What changed?">
+      <button aria-pressed="true" aria-controls="marks">Leaf marks</button>
+      <button aria-pressed="false" aria-controls="nutrition">Yellowing & growth</button>
+      <button aria-pressed="false" aria-controls="wood">Stems & roots</button>
+      <button aria-pressed="false" aria-controls="field">Whole bushes</button>
+    </div>
+    <div class="signs" id="marks" role="group" aria-label="Leaf marks">
+      <button data-case="blister">White blisters</button><button data-case="bronze">Bronze leaves</button><button data-case="grey">Brown patches</button><button data-case="brown">Dry tips</button><button data-case="mosquito">Pinprick spots</button><button data-case="algal">Rusty circles</button>
+    </div>
+    <div class="signs" id="nutrition" role="group" aria-label="Leaf colour and growth" hidden>
+      <button data-case="magnesium">Yellow between veins</button><button data-case="nitrogen">Pale shoots</button><button data-case="potassium">Scorched edges</button><button data-case="sulphur">Green vein network</button><button data-case="zinc">Small curved leaves</button>
+    </div>
+    <div class="signs" id="wood" role="group" aria-label="Stems and roots" hidden>
+      <button data-case="borer">Holes in wood</button><button data-case="roots">Dry leaves stay on</button><button data-case="collar">Wound at soil level</button><button data-case="dieback">Dying branch tips</button>
+    </div>
+    <div class="signs" id="field" role="group" aria-label="Whole bushes" hidden>
+      <button data-case="cold">Dieback after frost</button><button data-case="dry">Wilting in dry weather</button><button data-case="decline">Bare or failing bushes</button><button data-case="unknown">Not sure</button>
+    </div>
+    <div class="comparison" id="case" aria-live="polite"></div>
+    <div class="advice">
+      <div><h3>Before treating a bush</h3><p><a href="https://www.upasitearesearch.org/coonoor/">UPASI Coonoor</a> advises Ooty growers and tests soil and micronutrients. Ask what to sample and whether treatment is needed. A photo or a dated bulletin cannot set a spray or fertiliser dose for your field.</p></div>
+      <button class="action" data-open="notes">Write a field note <span>↗</span></button>
+    </div>
+    <p class="photo-credit">Sources checked 22 December 2026. UPASI describes symptoms across South India. District bulletins apply to the dates shown. The questions and sketches are Hatti Tea’s own, without independent agronomist review.</p>
+    <p class="photo-credit">The photos show examples, not local outbreaks. Leaf photos: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12221660/">Alam et al., teaLeafBD, Bangladesh, figures 2–6 and 8</a> (<a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>). Blister: <a href="https://gd.eppo.int/taxon/EXOBVE/photos">Parthasarathy Seethapathy via EPPO</a>, educational use only. See the footer for Nilgiris photo credits.</p>
+  </section>
+  <section id="villages">
+    <div><small>Our hatties &nbsp; / &nbsp; Udhagai</small>
+      <svg viewBox="0 0 480 310" role="img" aria-label="Illustrated name boards for Thummanahatty, Morikal and Baralatty">
+        <circle cx="330" cy="131" r="99" fill="#f5d578"/>
+        <path fill="#adbf98" d="M0 211Q120 105 223 174T480 139V300H0Z"/>
+        <path fill="#58805a" d="M0 176Q97 159 231 221T480 175V300H0Z"/>
+        <path fill="#254638" d="M148 34h15v254h-15zm140 1h15v253h-15z"/>
+        <g fill="#fad56d" stroke="#203a2d" stroke-width="4">
+          <rect x="75" y="43" width="300" height="58" rx="5" transform="rotate(-2 225 72)"/>
+          <rect x="99" y="113" width="252" height="58" rx="5" transform="rotate(1 225 142)"/>
+          <rect x="91" y="183" width="268" height="58" rx="5" transform="rotate(-1 225 212)"/>
+        </g>
+        <g text-anchor="middle" font-family="DM" font-weight="bold" font-size="26" letter-spacing="2" fill="#203a2d">
+          <text x="225" y="81" font-size="24" transform="rotate(-2 225 72)">THUMMANAHATTY</text>
+          <text x="225" y="151" transform="rotate(1 225 142)">MORIKAL</text>
+          <text x="225" y="221" transform="rotate(-1 225 212)">BARALATTY</text>
+        </g>
+        <path fill="#163f32" d="M0 225Q98 264 190 265T480 216V300H0Z"/>
+        <path fill="none" stroke="#a2b975" stroke-width="5" d="M0 241Q130 290 241 276T480 230M0 258Q196 332 480 247M0 278l70 19m213 0q103-11 197-33m-53 32 53-13"/>
+      </svg>
+    </div>
+    <div><h3>What do you call this field?</h3><p>Start a walk with someone who knows the land. Ask for the field’s local name, the landmark that marks its edge and the story behind it. Write down the words as you hear them.</p>
+    <p>Thummanahatty, Morikal and Baralatty are neighbours. The <a href="https://cdn.s3waas.gov.in/s339461a19e9eddfb385ea76b26521ea48/uploads/2025/08/17543015521327.pdf#page=577">district’s hamlet list</a> groups all three under one panchayat. Our illustrated boards use the names we hear at home.</p><button class="action" data-open="notes">Write a field note <span>↗</span></button></div>
+  </section>
+</main>
+<footer><a href="#home">Hatti Tea ↑</a><button data-open="credits">Sources & photography</button></footer>
+<dialog aria-labelledby="title">
+  <form method="dialog"><button aria-label="Close">×</button></form>
+  <small id="label"></small><h2 id="title"></h2>
+  <div id="page"></div>
+</dialog>
+<template id="shoot">
+  <p>Look at a bush from the side. Below the green surface is a spreading frame of woody branches. Above it, a soft stem carries leaves of different ages. The part that goes to the factory is the young shoot.</p>
+  <h3>Count down from the tip</h3><p>Find the narrow, still-folded tip. This is the leaf bud. Count the first two open leaves immediately below it. The Nilgiris agriculture plan calls this combination “two leaves and a bud”. A leaf lower down on the stem may already feel much firmer. Ask a plucker to let you feel the difference on a picked shoot.</p>
+  <figure><img src="media/flower.webp" alt="White petals around a yellow centre on a tea bush"><figcaption>Photograph · Tea flower in Ooty, Dr. Chinchu C. This is a flower, not the bud counted at plucking.</figcaption></figure>
+  <h3>Watch a new shoot form</h3><p>Choose a bush beside a recognisable post. Photograph the same branch after one round and before the next. Look at the angle between a leaf and the stem for a side shoot. Note which leaves stayed on the bush to support new growth. Ask the plucker to point out an actively growing tip and a resting one.</p>
+  <a class="crop"></a>
+</template>
+<template id="rainfall">
+  <p>It can be raining in Ooty town while a family is waiting for rain near Thummanahatty. There’s a useful clue in two district records.</p>
+  <h3>Find the right side of the hill</h3><p>The statistical handbook lists Thummanahatty in Thuneri firka, a group of revenue villages. The agricultural plan describes Thuneri as a rain-shadow area and urban Udhagamandalam as a heavy-rain area. Hills can shelter one side from rain-bearing winds. That distinction matters more than the short distance to town.</p>
+  <p>These records describe an area. They don’t tell us how much fell in Morikal or Baralatty last night. The district receives rain from both the southwest and northeast monsoons.</p>
+  <h3>Make a rain record</h3><p>Use the same gauge in an open spot, away from tree drip. Read it at the same time daily, record millimetres and empty it. Write “missed” rather than zero when nobody checked. Pair the total with a field observation: did water leave the path, or did puddles remain?</p>
+  <p>Before arranging work, compare the last week’s readings with conditions at the actual bushes. Keep separate records if two sites have gauges.</p>
+  <a class="firka"></a><a class="climate"></a><a class="monsoon"></a>
+</template>
+<template id="pluck">
+  <p>Ask a plucker to point out a shoot they’d pick today and one they’d leave. Look for the unopened tip and the two tender leaves below it. The next decision is whether enough of the field is ready for a round.</p>
+  <h3>Look across the bushes</h3><p>The upper surface where shoots are picked is the plucking table. One pass through a field is a round. Ask where the last round ended and how much fresh growth the pluckers want before returning.</p>
+  <h3>Compare a handful</h3><p>Ask someone at collection to show you the difference between tender leaf and coarse stem. Check what your centre accepts this week before changing how you pick.</p>
+  <h3>Follow the same row twice</h3><p>Compare the edge, middle and sheltered end of the row. Mark where most shoots are still short and where stems are becoming coarse. Write down the two picking dates, the leaf weight and any feedback from the centre. A short interval with little new growth and a long interval with coarse leaf tell different stories.</p>
+  <p>Researchers visiting Nilgiris cooperatives found thick stems among some deliveries. Ask the team to show you a representative handful before weighing. Don’t turn one field’s interval into a fixed timetable for the whole holding.</p>
+  <a class="crop"></a><a class="coop"></a>
+</template>
+<template id="care">
+  <p>Choose two spots you can find again, one near the bottom and one higher up. Take a wide photograph and a close view of new growth at each. Use the same landmarks next time.</p>
+  <h3>Draw the field as people work it</h3><p>Start at the collection path. Sketch the bends, shade trees and drains. Ask where picking stops on one day and starts on the next. Give each patch its familiar name. A field boundary on paper may cross several sections with different pruning histories.</p>
+  <p>Mark gaps in the rows separately from paths. In the Nilgiris district plan, filling gaps and improving drainage are both options for established tea. If the same gap keeps opening after planting, look for runoff or failing neighbours before buying more plants.</p>
+  <h3>Follow the water</h3><p>After rain, when the paths are safe, look for soil washed onto a path, exposed roots or water crossing the rows. Mark blocked drains for clearing and check whether water still crosses the field after the next shower. Ask for site advice before cutting a new channel.</p>
+  <h3>Before pruning or feeding</h3><p>Pruning cuts back older growth to renew the bush’s frame. Find out when each section was cut and how evenly it grew back. Bring the dates, photos and last soil report to the Coonoor centre. Ask which patches to sample separately before deciding what to apply.</p>
+  <a class="land">Nilgiris district plan, table 5.8 ↗</a><p><a class="lab">UPASI Coonoor soil testing and advice ↗</a></p>
+</template>
+<template id="prune">
+  <p>Ask to see an old cut beneath the leaves. Follow the younger branches growing above it. The cut tells you where an earlier generation of shoots started and how much the plucking surface has risen.</p>
+  <h3>What is the cut meant to fix?</h3><p>The district plan distinguishes several jobs. A <b>skiff</b> takes off a thin layer of recent growth to even the surface. A <b>light prune</b> keeps the bush within reach while respecting the previous cut. A <b>medium prune</b> goes lower to stimulate new wood when the bush is too tall.</p>
+  <p><b>Formation</b> develops the spread of a young bush. <b>Rejuvenation</b> is a severe cut into an old frame. These jobs can look similar from the road but involve very different bushes and recovery risks.</p>
+  <h3>Plan for the missing harvest</h3><p>List the last cut, return to picking, frost history and weak patches for each field. Ask which section can rest while the others supply leaf. A field that recovered unevenly deserves an inspection before another cut.</p>
+  <p>Afterwards, revisit the same bushes. Record new shoots across the frame, bare arms and the first accepted delivery. Let a local adviser assess vigour, moisture and exposure before choosing a date or height.</p>
+  <a class="crop"></a><a class="lab"></a>
+</template>
+<template id="soil">
+  <p>A village average can be misleading. The 2017 district plan rated nitrogen, phosphorus and potassium all high for Thummanahatty. That was a village summary across land uses, not a soil test of your tea.</p>
+  <h3>Start with the sample</h3><p>Match the report to a field, collection date and recent applications. Ask the Coonoor lab about sampling depth, timing and how many spots to combine. Keep an unusual patch separate from a healthy comparison. Sampling just after feeding can distort the result.</p>
+  <h3>Read three lines together</h3><p><b>pH</b> measures acidity. A 2019 Nilgiris study used 4.5–5.5 as the preferred range for tea. Of 62 Ooty samples submitted, 40 were below 4.5. That finding describes the samples, not every Ooty garden.</p>
+  <p><b>Organic matter</b> affects how soil holds water and nutrients. Check whether the report lists organic carbon or organic matter, as the percentages differ. The study also used different organic matter bands at different elevations.</p>
+  <p><b>N, P and K</b> are nitrogen, phosphorus and potassium. Ask which nutrient limits growth and whether manure already applied has been counted. Dolomite changes acidity and supplies calcium and magnesium. A low pH alone doesn’t tell you how much to use.</p>
+  <p>Before buying, have the lab write the product, amount, area unit and timing together. Check acres against hectares.</p>
+  <a class="villageSoil"></a><a class="study"></a><a class="lab"></a>
+</template>
+<template id="shade">
+  <p>Stand beside a silver oak and look across the row. Where does its shadow end? Compare leaf growth, dampness and weeds under the crown with a nearby open strip of similar age.</p>
+  <h3>Separate shade from slope</h3><p>The Nilgiris district plan recommends shade trees where needed in established tea. A shaded hollow may also collect water. Compare spots at the same height on the slope before attributing weak growth to a tree. Repeat at a different time of day.</p>
+  <h3>Which plants are doing a job?</h3><p>Mark weeds crowding a replacement bush or obstructing a path. Distinguish these from grass deliberately retained in a waterway. The district plan includes grassed waterways to help move runoff without stripping soil. Ask the field team to identify those strips before clearing.</p>
+  <h3>Read the outlet</h3><p>After rain, wait until the path is safe. Look for silt behind a blockage and fresh cuts below the outlet. Arrange safe clearing of existing drains, then check the same spot after rain. New trenches, water diversions and overhead branch work need experienced local assessment.</p>
+  <a class="land"></a><a class="lab"></a>
+</template>
+<template id="frost">
+  <p>When a patch of tips goes dark, first ask when the change appeared. A sudden change after a cold night calls for a different investigation from a patch that has been thinning for weeks.</p>
+  <h3>Cold nights and dry days</h3><p>The November 2026 Nilgiris advisory describes December fog followed by sunny dry days and possible night frost from January to March. These are district watch periods. Use what happened overnight in your field.</p>
+  <p>Compare low ground with a row upslope. Cold air can settle in hollows. Photograph the boundary between damaged and green shoots. Mark young plants and recently pruned sections separately, and keep a date for each cold event.</p>
+  <h3>When the rain stays away</h3><p>Note whether new shoots are slowing across the field or only in exposed rows. Compare the last two plucking intervals and rainfall records. Check for a blocked supply if a section is irrigated. Don’t assume every brown tip means drought.</p>
+  <h3>When heavy rain returns</h3><p>Stay off unstable slopes during warnings. TNAU’s October rain bulletin advised postponing fertiliser and spray work during heavy rain. Check the current warning before restarting. Ask for an inspection if damage spreads beyond the original patch.</p>
+  <a class="winter"></a><a class="rain"></a>
+</template>
+<template id="health">
+  <a href="#hospital">Compare photographs in the visual tea hospital →</a>
+  <p>Start with the age of the leaf. Is the change on the tender shoot that would be picked, or in the older foliage beneath it? Then check both surfaces in good light.</p>
+  <h3>Tender leaf with a raised patch</h3><p>In prolonged wet, cloudy conditions, look for a small translucent spot. In blister blight, the top can become sunken while the underside bulges and turns grey, then white. TNAU flagged this risk in a Nilgiris heavy-rain advisory. A single white mark is not enough to confirm it.</p>
+  <h3>Older leaves turning bronze</h3><p>Red spider mite damage can begin along the central rib and veins on the upper surface. Look with a hand lens for mites and fine threads. The Tea Board recorded this pest in the Nilgiris historically. That doesn’t establish an outbreak in your village today.</p>
+  <h3>Give the adviser a useful picture</h3><p>Take one view of the row, one of the whole shoot and one of each leaf surface. Include the date, wet or dry conditions and whether nearby bushes show the same signs. If tips are dying back or the patch is expanding, contact the Coonoor centre promptly.</p>
+  <p>Use the symptom reference for recognition only. Before treatment, confirm the diagnosis, current permitted products and the required wait before plucking.</p>
+  <a class="rain"></a><a class="symptoms"></a><a class="survey"></a><a class="lab"></a>
+</template>
+<template id="weigh">
+  <p>Follow one delivery from your field to the cooperative collection centre. Ask to see the scale and the receipt together. The gross weight includes the bag. Tare is the weight of the empty bag.</p>
+  <h3>Read a sample slip</h3><p>Example only: if the scale reads 42 kg and the bag weighs 2 kg, that leaves 40 kg of leaf before other adjustments. Ask which number the centre credits and how it records quality deductions.</p>
+  <h3>When the statement arrives</h3><p>Add the credited weights from slips within that payment period. If they differ from the statement, check dates and receipt numbers first. Count a combined delivery only once, even if it came from several fields.</p>
+  <h3>Where quality enters the picture</h3><p>A Nilgiris cooperative study describes inspection at collection, weighing, a receipt and another weighing at the factory. Keep the grower’s receipt separate from any lorry total. Ask whether the centre records a grade, rejected weight or a price adjustment. A lower rate and a lower credited weight are different things.</p>
+  <p>Write the factory name from the slip, centre, date, reference, credited kg and any adjustment. Confirm current collection times and rules locally. Keep membership numbers out of community photos.</p><a class="coop"></a>
+</template>
+<template id="costs">
+  <p>Start with credited green leaf, not the factory’s finished tea. Use the same delivery period for both the kilograms and the costs. If a payment arrives late, put the delivery month beside the bank date.</p>
+  <h3>Keep two totals</h3><p>The Tea Board’s historical Nilgiris survey separated plucking, weeding, fertilisers, pruning, transport and other cultivation costs. Use those headings with today’s bills. Keep family work hours separately so unpaid work remains visible.</p>
+  <p><b>Worked example, not local rates.</b> Suppose a month’s slips total 400 kg. Plucking costs ₹4,800 and transport ₹400. Dividing ₹5,200 by 400 gives ₹13 per credited kg for harvest and transport.</p>
+  <p>Add ₹1,200 in other field costs and the cash cost reaches ₹16/kg. At an example ₹19/kg, the leaf earns ₹7,600. That leaves ₹1,200 before unpaid work, equipment wear or other uncounted costs. If the statement already deducted transport, don’t subtract it again.</p>
+  <h3>Compare a full year</h3><p>A pruning month can have expenses but no leaf. Carry those costs into the annual total. Divide total annual costs by total annual credited kg, rather than averaging monthly rates. If no leaf was sold, report costs alone.</p>
+  <a class="survey"></a><a class="coop"></a>
+</template>
+<template id="year">
+  <p>Build a working calendar around three records: the weather in the field, the last job completed and the next thing to check. Put a person’s name against the next visit.</p>
+  <h3>December to March · Compare</h3><p>Choose a low row and one upslope before frost. After cold nights, mark damage and return to photograph fresh growth. During dry spells, record the time between rounds and note where shoots stall first.</p>
+  <h3>April and May · Prepare</h3><p>Use a safe dry day to trace drain outlets and check gaps in the rows. Review soil reports and the previous pruning record. These are planning prompts, not fixed months to prune or feed.</p>
+  <h3>June to November · Follow the rain</h3><p>Track southwest and northeast monsoon rain separately. After heavy showers check erosion when safe. During prolonged leaf wetness inspect young shoots. If a usual wet month stays dry, follow actual growth instead of last year’s picking dates.</p>
+  <h3>Close each month</h3><p>Reconcile slips with the cooperative statement. Record one completed repair, one unresolved problem and the next visit date. Use the monthly selector below the handbook for a field exercise.</p>
+  <a class="monsoon"></a><a class="winter"></a><a class="rain"></a>
+</template>
+<template id="notes">
+  <p>Keep field names, plucking dates and receipt weights here. Anyone using this browser profile can read them. No account or sync. Save a copy before clearing browser data or moving to another device.</p>
+  <label>Field notes<textarea rows="8" placeholder="Date · Field name · Last round&#10;Leaf credited (kg) · Receipt no.&#10;What changed? What needs a second look?"></textarea></label>
+  <p role="status"></p><button class="action" id="download">Download a copy ↓</button>
+</template>
+<template id="credits">
+  <p>Each lesson links to its local evidence. The calendar turns district findings into suggested observations. It has not been reviewed by a village agronomist.</p>
+  <p>Hatti Tea’s nine illustrated plates were generated with AI for this handbook. They are teaching aids, not field photographs, diagnostic references or instructions for making cuts.</p>
+  <h3>Photographed in the Nilgiris</h3>
+  <p>Timothy A. Gonsalves: <a href="https://commons.wikimedia.org/wiki/File:Glendale_Tea_Fields_Kattery_Jul25_A7CR_06095.jpg">Glendale, Kattery</a>, <a href="https://commons.wikimedia.org/wiki/File:Tea_Rows_Monarch_Ooty_Nilgiris_Mar21_A7C_00291.jpg">Monarch, Ooty</a> and <a href="https://commons.wikimedia.org/wiki/File:Gandhipuram_Tea_Estate_Coonoor_Nilgiris_Jun25_A7CR_05879.jpg">Gandhipuram, Coonoor</a>. Dr. Chinchu C.: <a href="https://commons.wikimedia.org/wiki/File:Tea_Flower_Ooty.jpg">Tea flower, Ooty</a>. These images remain under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+  <p>Sandip Bhattacharya: <a href="https://commons.wikimedia.org/wiki/File:Tea_factory_and_tea_plantation.jpg">Tea factory and tea plantation</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</p>
+  <p>Via Wikimedia Commons. Resized, converted to WebP and cropped for display. These are regional views, not photographs of individual family holdings.</p>
+</template>
+</html>
